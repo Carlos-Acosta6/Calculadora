@@ -1,0 +1,354 @@
+@import url('https://fonts.googleapis.com/css2?family=League+Spartan:wght@100..900&display=swap');
+
+html {
+
+    font-size: 62.5%;
+
+    /* Theme 1 */
+
+    /* Backgrounds */
+
+    --main-background: #3a4764;
+    --toggle-background: #232c43;
+    --screen-background: #182034;
+
+    /* Keys */
+
+    --key-background-azul: #637097;
+    --key-shadow-azul: #404e72;
+
+    --key-background-toggle: #d03f2f;
+    --key-shadow-red: #93261a;
+
+    --key-background: #e6e6e6;
+    --key-shadow-orange: #b4a597;
+
+    /* Text */
+
+    --gris: #444b5a;
+    --White: #ffffff;
+
+    /* Theme 2 */
+
+    /* Backgrounds */
+
+    --t2-main-background: #e6e6e6;
+    --t2-toggle-background: #d1cccc;
+    --t2-screen-background: #ededed;
+
+    /* Keys */
+
+    --t2-key-background: #377f86;
+    --t2-key-shadow: #1b5f65;
+   --t2-key-background-toggle: #ca5502;
+    --t2-key-shadow: #893901;
+    --t2-key-background-botones: #e6e6e6;
+    --t2-key-shadow: #a69d91;
+    
+    /* Text  */
+    
+    --amarillo-blanco: #35352c;
+
+    /* Theme 3 */
+
+    /* Backgrounds */
+
+    --t3-main-background: #160628;
+    --t3-toggle-background: #1d0934;
+    
+
+    /* Keys */
+
+    --t3-key-background: #58077d;
+    --t3-key-shadow: #bc15f4;
+   --t3-key-background-toggle: #00e0d1;
+    --t3-key-shadow: #6cf9f2;
+    --t3-key-background-botones: #341c4f;
+    --t3-key-shadow: #871c9c;
+    
+    /* Text  */
+    
+    --amarillo: #ffe53d;
+    --azul-oscuro: #1b2428;
+   
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "League Spartan", sans-serif;
+    font-weight: 700;
+    background-color: var(--main-background);
+    transition: background-color 0.8s ease-out;
+}
+
+.calculator {
+
+    max-width: 350px;
+    width: 90%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1.6rem;
+
+
+}
+
+.arriba {
+    display: flex;
+    justify-content: space-between;
+    align-items: last baseline;
+}
+
+.titulo {
+    font-size: 1.3rem;
+    color: var(--White);
+}
+
+.cambiar-tema {
+    display: flex;
+    flex-direction: column;
+    width: 52px;
+    gap: 2px;
+
+}
+
+.numeros {
+    display: flex;
+    justify-content: space-around;
+    gap: 3px;
+    align-items: center;
+    color: var(--White);
+}
+
+.numeros span {
+    display: block;
+    font-size: 1.2rem;
+   
+}
+
+.container-boton {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 2px;
+    align-self: center;
+    width: 100%;
+    height: 20px;
+    border-radius: 10px;
+    background-color: var(--toggle-background);
+    position: relative;
+    --before-color: var(--White)
+
+}
+
+.container-boton::before {
+    position: absolute;
+    content: 'THEME';
+    color: var(--before-color);
+    left: 0;
+    transform: translate(-150%, 15%);
+    font-size: 1.1rem;
+    letter-spacing: .5px;
+}
+
+.boton-move {
+    display: block;
+    background-color: var(--key-background-toggle);
+    height: 1.2rem;
+    width: 1.2rem;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+#Btn-2, #Btn-3{
+    background-color: transparent;
+}
+
+/* PARTE DEL INPUT DONDE IRAN LOS DATOS A EVALUAR */
+
+.medio {
+    height: 90px;
+
+}
+
+#presentar-numeros {
+
+    text-align: right;
+    width: 100%;
+    height: 100%;
+    border-radius: 7px;
+    padding: 1rem;
+    font-size: 4.8rem;
+    font-weight: bold;
+    letter-spacing: -.5px;
+    border: none;
+    background-color: var(--screen-background);
+    color: var(--White);
+    cursor: default;
+
+}
+
+/* BOTONES */
+
+.abajo {
+    padding: 2rem;
+    border-radius: 5px;
+    background-color: var(--toggle-background);
+}
+
+.container-numeros {
+    list-style: none;
+    display: grid;
+    justify-items: center;
+    align-items: center;
+    gap: 1.5rem;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(5, 1fr);
+
+}
+
+.botones {
+    display: block;
+    text-align: center;
+    font-size: 2rem;
+    width: 100%;
+    padding: 1rem 0;
+    border-radius: 5px;
+    color: var(--gris);
+    cursor: pointer;
+
+}
+
+.blancos {
+    background-color: var(--key-background);
+    box-shadow: 0 3px 1px var(--key-shadow-orange);
+}
+
+.blancos:active {
+    background-color: var(--White);
+}
+
+.eliminar {
+    background-color: var(--key-background-azul);
+    box-shadow: 0 3px 1px var(--key-shadow-azul);
+    color: var(--White);
+}
+
+.eliminar:active {
+    background-color: var(--key-shadow-azul);
+}
+
+.operar {
+    background-color: var(--key-background-toggle);
+    box-shadow: 0 3px 1px var(--key-shadow-red);
+    color: var(--White);
+
+}
+
+.operar:active{
+    background-color: var(--key-shadow-red);
+}
+
+/* POSICIONAR TECLAS */
+
+.botones:first-child {
+    grid-column: 1;
+    grid-row: 3;
+}
+
+.botones:nth-child(2) {
+    grid-column: 2;
+    grid-row: 3;
+}
+
+.botones:nth-child(3) {
+    grid-column: 3;
+    grid-row: 3;
+}
+
+.botones:nth-child(4) {
+    grid-column: 1;
+    grid-row: 2;
+}
+
+.botones:nth-child(5) {
+    grid-column: 2;
+    grid-row: 2;
+}
+
+.botones:nth-child(6) {
+    grid-column: 3;
+    grid-row: 2;
+}
+
+.botones:nth-child(7) {
+    grid-column: 1;
+    grid-row: 1;
+}
+
+.botones:nth-child(8) {
+    grid-column: 2;
+    grid-row: 1;
+}
+
+.botones:nth-child(9) {
+    grid-column: 3;
+    grid-row: 1;
+}
+
+.botones:nth-child(10) {
+    grid-column: 2;
+    grid-row: 4;
+}
+
+.botones:nth-child(11) {
+    grid-column: 4;
+    grid-row: 2;
+}
+
+.botones:nth-child(12) {
+    grid-column: 4;
+    grid-row: 3;
+}
+
+.botones:nth-child(13) {
+    grid-column: 4;
+    grid-row: 4;
+}
+
+.botones:nth-child(14) {
+    grid-column: 3;
+    grid-row: 4;
+}
+
+.botones:nth-child(15) {
+    grid-column: 1;
+    grid-row: 4;
+}
+
+.botones:nth-child(16) {
+    grid-column: 4;
+    grid-row: 1;
+}
+
+.botones:nth-child(17) {
+    grid-column: 1 / span 2;
+    grid-row: 5;
+}
+
+.botones:last-child {
+    grid-column: 3 / span 2;
+}
+
+
+
+

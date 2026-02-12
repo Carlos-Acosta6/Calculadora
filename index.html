@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculadora</title>
+
+  <link rel="stylesheet" href="css/index.css">
+  <link rel="stylesheet" href="css/mediaquerys.css">
+
+</head>
+
+<body>
+
+  <div class="calculator">
+
+    <div class="arriba">
+
+      <section class="titulo">
+        <h1>calc</h1>
+      </section>
+
+      <div class="cambiar-tema">
+
+        <div class="numeros">
+          <span>1</span>
+
+          <span>2</span>
+
+          <span>3</span>
+        </div>
+
+        <div class="container-boton">
+          <span class="boton-move" role="button" id="Btn-1"></span>
+
+          <span class="boton-move" role="button" id="Btn-2"></span>
+
+          <span class="boton-move" role="button" id="Btn-3"></span>
+        </div>
+
+      </div>
+
+    </div>
+
+    <div class="medio">
+
+      <input type="text" id="presentar-numeros" disabled>
+
+    </div>
+
+    <div class="abajo">
+
+      <ul class="container-numeros">
+
+        <li class="botones blancos" role="button" data-value="1">1</li>
+        <li class="botones blancos" role="button" data-value="2">2</li>
+        <li class="botones blancos" role="button" data-value="3">3</li>
+        <li class="botones blancos" role="button" data-value="4">4</li>
+        <li class="botones blancos" role="button" data-value="5">5</li>
+        <li class="botones blancos" role="button" data-value="6">6</li>
+        <li class="botones blancos" role="button" data-value="7">7</li>
+        <li class="botones blancos" role="button" data-value="8">8</li>
+        <li class="botones blancos" role="button" data-value="9">9</li>
+        <li class="botones blancos" role="button" data-value="0">0</li>
+        <li class="botones blancos" role="button" data-value="+">+</li>
+        <li class="botones blancos" role="button" data-value="-">-</li>
+        <li class="botones blancos" role="button" data-value="*">x</li>
+        <li class="botones blancos" role="button" data-value="/">/</li>
+        <li class="botones blancos" role="button" data-value=".">.</li>
+
+        <li class="botones eliminar" id="del" role="button"> DEL</li>
+        <li class="botones eliminar" id="reset" role="button">RESET</li>
+
+        <li class="botones operar" role="button">=</li>
+
+
+
+      </ul>
+
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+
+</body>
+
+</html>
